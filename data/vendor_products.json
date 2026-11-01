@@ -1,0 +1,44 @@
+[
+  {
+    "id": "PROD-2026-00001",
+    "vendorId": "ING-VEN-2026-00001",
+    "name": "Unitized Structural Glazing System (UGS-75)",
+    "category": "Façade",
+    "description": "Thermally broken unitized curtain wall system engineered for high-rise commercial towers with double-glazed low-E IGUs and wind load certification up to 2.5 kPa."
+  },
+  {
+    "id": "PROD-2026-00002",
+    "vendorId": "ING-VEN-2026-00001",
+    "name": "Perforated Architectural Aluminium Louvers",
+    "category": "Building Materials",
+    "description": "Grade 6063-T6 extruded architectural aluminium louvers with PVDF 3-coat metallic finish for solar shading and aesthetic envelope applications."
+  },
+  {
+    "id": "PROD-2026-00003",
+    "vendorId": "ING-VEN-2026-00002",
+    "name": "Architectural Recessed Linear LED Luminaires",
+    "category": "Lighting",
+    "description": "High-CRI (95+) dark-light reflector recessed magnetic track linear lighting with DALI-2 dimming protocol and interchangeable beam angles (15°, 30°, 45°)."
+  },
+  {
+    "id": "PROD-2026-00004",
+    "vendorId": "ING-VEN-2026-00002",
+    "name": "Outdoor Inground Uplighters & Façade Grazers",
+    "category": "Lighting",
+    "description": "IP67 walk-over stainless steel 316L housing uplighters with honeycomb glare louvers and asymmetrical optical distributions for architectural wall grazing."
+  },
+  {
+    "id": "PROD-2026-00005",
+    "vendorId": "ING-VEN-2026-00003",
+    "name": "Seamless Terrazzo Agglomerate Slabs & Tiles",
+    "category": "Flooring",
+    "description": "Engineered resin-bonded Italian marble aggregate terrazzo slabs in 1200x600mm and bespoke bespoke color palettes with high abrasion resistance (PEI IV)."
+  },
+  {
+    "id": "PROD-545142-001",
+    "vendorId": "ING-VEN-2026-00004",
+    "name": "Variable Refrigerant Flow (VRF) Heat Recovery System",
+    "category": "HVAC",
+    "description": "High-efficiency VRF inverter system with simultaneous heating and cooling capabilities."
+  }
+]

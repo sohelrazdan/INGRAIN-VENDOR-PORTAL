@@ -1,0 +1,90 @@
+[
+  {
+    "id": "ING-VEN-2026-00001",
+    "companyName": "Apex Façade Systems Pvt Ltd",
+    "productScopes": [
+      "Façade",
+      "Structural",
+      "Building Materials"
+    ],
+    "region": [
+      "Pan India",
+      "West India"
+    ],
+    "officeAddress": "Plot 42, MIDC Industrial Area, Andheri East, Mumbai, Maharashtra 400093",
+    "contactPerson": "Rajesh Sharma",
+    "designation": "Director of Business Development",
+    "mobileNumber": "9820145678",
+    "attachment": {
+      "fileName": "Apex_Facade_Catalogue_2026.pdf",
+      "fileSize": 4200000,
+      "fileType": "application/pdf",
+      "fileUrl": null
+    },
+    "registrationDate": "2026-10-05T10:30:00.000Z",
+    "status": "Approved",
+    "usedByIngrain": true
+  },
+  {
+    "id": "ING-VEN-2026-00002",
+    "companyName": "Lumina Architectural Lighting",
+    "productScopes": [
+      "Lighting",
+      "Electrical"
+    ],
+    "region": [
+      "North India",
+      "West India"
+    ],
+    "officeAddress": "Unit 204, Okhla Phase III, New Delhi, Delhi 110020",
+    "contactPerson": "Ananya Deshmukh",
+    "designation": "Senior Product Specialist",
+    "mobileNumber": "9811234567",
+    "attachment": {
+      "fileName": "Lumina_Architectural_Profile.pdf",
+      "fileSize": 2850000,
+      "fileType": "application/pdf",
+      "fileUrl": null
+    },
+    "registrationDate": "2026-10-10T14:15:00.000Z",
+    "status": "Pending Review"
+  },
+  {
+    "id": "ING-VEN-2026-00003",
+    "companyName": "TerraCraft Flooring & Surfaces",
+    "productScopes": [
+      "Flooring",
+      "Building Materials",
+      "Interior"
+    ],
+    "region": [
+      "South India",
+      "Central India"
+    ],
+    "officeAddress": "12B Industrial Suburb, Yeshwanthpur, Bengaluru, Karnataka 560022",
+    "contactPerson": "Vikram Venkatesh",
+    "designation": "Managing Partner",
+    "mobileNumber": "9845012345",
+    "attachment": null,
+    "registrationDate": "2026-10-11T09:45:00.000Z",
+    "status": "Pending Review"
+  },
+  {
+    "id": "ING-VEN-2026-00004",
+    "companyName": "Zenith HVAC Systems",
+    "productScopes": [
+      "HVAC",
+      "MEP"
+    ],
+    "region": [
+      "North India"
+    ],
+    "officeAddress": "Sector 62, Noida, Uttar Pradesh 201309",
+    "contactPerson": "Rohit Verma",
+    "designation": "Sales Lead",
+    "mobileNumber": "9876543210",
+    "attachment": null,
+    "registrationDate": "2026-10-12T09:15:45.142Z",
+    "status": "Pending Review"
+  }
+]

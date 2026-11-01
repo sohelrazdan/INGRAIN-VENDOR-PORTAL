@@ -1,0 +1,6 @@
+{
+  "name": "INGRAIN – Vendor Registration Portal",
+  "description": "Official vendor registration portal for INGRAIN. Register company details, product scope, product specifications, and company profile catalogue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
